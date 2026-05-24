@@ -1,0 +1,235 @@
+Quiero que crees una librería UI completa para Roblox Lua inspirada en la experiencia moderna y elegante de Rayfield, pero totalmente original y más avanzada visualmente.
+
+La librería debe llamarse “NebulaUI”.
+
+OBJETIVO:
+Desarrollar una librería profesional para scripts Roblox con una interfaz extremadamente moderna, fluida, optimizada y fácil de usar, junto con una página web/documentación interactiva y hermosa que explique cómo usar cada componente.
+
+━━━━━━━━━━━━━━━━━━
+📦 LIBRERÍA ROBLOX
+━━━━━━━━━━━━━━━━━━
+
+REQUISITOS:
+- Lenguaje: LuaU (Roblox)
+- Compatible con executors modernos
+- Arquitectura modular
+- Código limpio y optimizado
+- Animaciones suaves con TweenService
+- Glassmorphism UI
+- Blur effects
+- Glow effects
+- Responsive
+- Mobile support
+- Draggable UI
+- Excelente rendimiento
+- API fácil de usar
+- Código comentado
+
+COMPONENTES:
+- Window System
+- Tabs
+- Sections
+- Buttons
+- Toggles
+- Sliders
+- Dropdowns
+- Multi Dropdowns
+- Keybinds
+- Color Picker
+- Text Inputs
+- Notifications
+- Dialog System
+- Loading Screen
+- Search Bar
+- Config Save/Load JSON
+- Theme Manager
+- Icon Support
+- Watermark
+- FPS/Ping Counter
+- Executor Detection
+- Minimize System
+
+TEMAS:
+- Dark
+- Purple Neon
+- Crimson
+- Aqua
+- Custom Theme API
+
+DISEÑO:
+- Futurista
+- Premium
+- Moderno
+- Sombras suaves
+- Blur background
+- Bordes redondeados
+- Animaciones elegantes
+- Dashboard style
+
+━━━━━━━━━━━━━━━━━━
+🌐 DOCUMENTACIÓN WEB
+━━━━━━━━━━━━━━━━━━
+
+Crear una web profesional para la documentación.
+
+TECNOLOGÍAS:
+- Next.js
+- React
+- TailwindCSS
+- TypeScript
+- Framer Motion
+- Deploy Ready para Vercel
+
+SECCIONES:
+- Home
+- Docs
+- Components
+- API
+- Themes
+- Examples
+- Changelog
+
+CARACTERÍSTICAS:
+- Landing page animada
+- Sidebar navegación
+- Buscador
+- Botones copiar código
+- Syntax Highlight
+- Preview interactivo
+- Responsive Design
+- Dark Mode
+- SEO Optimizado
+- Open Graph Metadata
+- Favicon
+- Página 404 personalizada
+
+━━━━━━━━━━━━━━━━━━
+☁️ DEPLOY EN VERCEL
+━━━━━━━━━━━━━━━━━━
+
+Configura TODO para Vercel.
+
+REQUISITOS:
+- vercel.json
+- .gitignore
+- .env.example
+- Scripts automáticos
+- Producción optimizada
+- Deploy automático desde GitHub
+
+EXPLICA PASO A PASO:
+1. Cómo crear cuenta GitHub
+2. Cómo subir proyecto
+3. Cómo conectar GitHub con Vercel
+4. Cómo importar repo
+5. Cómo deployar
+6. Cómo actualizar automáticamente
+7. Cómo usar dominio personalizado
+8. Cómo activar HTTPS gratis
+9. Cómo mantener la web online
+10. Cómo compartir el link
+
+EXPLICA ESTOS COMANDOS:
+npm install
+npm run dev
+npm run build
+vercel
+vercel --prod
+git init
+git add .
+git commit -m "Initial commit"
+
+━━━━━━━━━━━━━━━━━━
+📁 ESTRUCTURA
+━━━━━━━━━━━━━━━━━━
+
+Crear:
+- README profesional
+- Estructura completa de carpetas
+- Branding/logo simple
+- Sistema de plugins
+- Ejemplos funcionales
+- Código real
+- Proyecto estilo open-source
+
+━━━━━━━━━━━━━━━━━━
+🎯 OBJETIVO FINAL
+━━━━━━━━━━━━━━━━━━
+
+Que cualquier persona pueda:
+1. Clonar el proyecto
+2. Ejecutar unos comandos
+3. Tener la documentación online profesionalmente usando Vercel
+4. Sin que la página expire
+
+━━━━━━━━━━━━━━━━━━
+📜 EJEMPLO DE USO
+━━━━━━━━━━━━━━━━━━
+
+Quiero que la librería permita hacer scripts así:
+
+local NebulaUI = loadstring(game:HttpGet("https://TU-URL"))()
+
+local Window = NebulaUI:CreateWindow({
+    Name = "Nebula Hub",
+    Theme = "Dark",
+    LoadingTitle = "NebulaUI",
+    LoadingSubtitle = "Premium UI Library"
+})
+
+local MainTab = Window:CreateTab("Main", "home")
+
+MainTab:CreateButton({
+    Name = "Auto Farm",
+    Callback = function()
+        print("Enabled")
+    end
+})
+
+MainTab:CreateToggle({
+    Name = "ESP",
+    CurrentValue = false,
+    Callback = function(Value)
+        print(Value)
+    end
+})
+
+MainTab:CreateSlider({
+    Name = "WalkSpeed",
+    Range = {16, 200},
+    Increment = 1,
+    CurrentValue = 16,
+    Callback = function(Value)
+        game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = Value
+    end
+})
+
+MainTab:CreateDropdown({
+    Name = "Select Weapon",
+    Options = {"Sword", "Gun", "Magic"},
+    CurrentOption = {"Sword"},
+    Callback = function(Option)
+        print(Option)
+    end
+})
+
+NebulaUI:Notify({
+    Title = "NebulaUI",
+    Content = "Library Loaded Successfully",
+    Duration = 5
+})
+
+━━━━━━━━━━━━━━━━━━
+🔥 IMPORTANTE
+━━━━━━━━━━━━━━━━━━
+
+- NO copiar Rayfield directamente
+- TODO debe funcionar realmente
+- NO placeholders
+- Calidad visual extremadamente alta
+- Optimizar rendimiento
+- Código mantenible
+- Código profesional
+- UX premium
+- Compatible con mobile y PC
+- Preparado para producción
